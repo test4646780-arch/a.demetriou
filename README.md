@@ -77,15 +77,15 @@ Parallel dazu lerne ich die Sprache weiter.
 * **B.A. Sociology** – Collegium Civitas *(2019 – 2022)*
 * **Forestry** – Warsaw University of Life Sciences *(2010 – 2015)*
 * **Sociology** – Maria Curie-Skłodowska University (UMCS) *(2006 - 2008
-* **Physical Security & Property Protection** – Vocational Security College
+* **Physical Security & Property Protection** –Ausbildung Security 
 * **Technical Secondary School  – IT & Software Development Profile *(Programming)*
 
 ---
 
 ## 📜 Certifications
 
-* **Cybersecurity:** Google Cybersecurity Professional Certificate | Cisco Networking Academy - Cybersecurity Defense Analyst | Certified Cybersecurity Expert (Cyberium Academy) | SOC Operator Training | Junior Cybersecurity Specialist (HackerU)
-* **OSINT & AI:** Advanced OSINT Program | Cyberstarter AI Program (Sekurak/Securitum) | Python & Machine Learning
+* **Cybersecurity:** Google Cybersecurity Professional Certificate | Cisco Networking Academy - Cybersecurity Defense Analyst | Certified Cybersecurity Expert | SOC Operator Training | Junior Cybersecurity Specialist 
+* **OSINT & AI:** Advanced OSINT Program | Cyberstarter AI Program  | Python & Machine Learning
 * **Other:** Licensed Private Detective (MSWiA) | Google Project Management Professional Certificate | EASA Remote Pilot Certificate A1/A2/A3
 *  **SANS Institute:** Cybersecurity Training & Hands-on Lab Materials (In Progress / Continuous Learning)
 * **Cisco Networking Academy:** Network Defense, CyberThreat Management & Foundational Security Training (Skills For All)
