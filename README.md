@@ -23,7 +23,9 @@ Currently pursuing a B.Sc. in Cybersecurity while continuously expanding practic
 * **AI & Automation:** ChatGPT, Microsoft Copilot, Claude, AI-assisted Security Research.
 * **Operating Systems:** Linux (System Hardening), Windows.
 * **Data Analysis:** Data Analysis, Information Correlation, Risk Assessment, Analytical Reporting.
-
+ I work in English and support my German written communication with approved tools, reviewing the final output myself, while learning the language in parallel.
+Ich arbeite auf Englisch und unterstütze meine schriftliche Kommunikation auf Deutsch mit zugelassenen Hilfsmitteln, wobei ich das Ergebnis stets selbst prüfe.
+Parallel dazu lerne ich die Sprache weiter.
 ---
 
 ## 📂 Selected Projects (GitHub & Labs)
